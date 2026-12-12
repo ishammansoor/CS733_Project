@@ -1,0 +1,9 @@
+librosa 
+soundfile 
+silero-vad 
+sentence-transformers 
+scikit-learn
+matplotlib
+pandas
+numpy
+huggingface_hub
